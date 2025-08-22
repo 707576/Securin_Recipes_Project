@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Homemade Sweet Potato Pie",
+    "cuisine": "American",
+    "description": "Classic southern recipe, this homemade sweet potato pie is rich and flavorful.",
+    "rating": 4.5,
+    "total_time": 90,
+    "prep_time": 30,
+    "cook_time": 60,
+    "servings": 8,
+    "calories": 320,
+    "fat": 12.5,
+    "protein": 4.2,
+    "carbs": 48.7
+  },
+  {
+    "title": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "description": "Traditional pasta dish made with eggs, cheese, pancetta, and pepper.",
+    "rating": 4.7,
+    "total_time": 25,
+    "prep_time": 10,
+    "cook_time": 15,
+    "servings": 4,
+    "calories": 450,
+    "fat": 18.3,
+    "protein": 16.4,
+    "carbs": 52.8
+  }
+]
